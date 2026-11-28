@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:14:37.219Z",
+ "generated": "2026-11-28T21:02:38.858Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46264,6 +46264,87 @@
    "tracks": 1,
    "country": null,
    "score": 0
+  },
+  "steven wilson": {
+   "name": "Steven Wilson",
+   "tracks": 1,
+   "country": "GB",
+   "area": "United Kingdom",
+   "areaId": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+   "score": 100,
+   "mbid": "3a51b862-0144-40f6-aa17-6aaeefea29d9",
+   "mbName": "Steven Wilson"
+  },
+  "leprous": {
+   "name": "Leprous",
+   "tracks": 1,
+   "country": "NO",
+   "area": "Norway",
+   "areaId": "6743d351-6f37-3049-9724-5041161fff4d",
+   "score": 100,
+   "mbid": "a2e55cf5-ca3a-4c26-ba62-fc4a4f2bc603",
+   "mbName": "Leprous"
+  },
+  "rebecca shoichet": {
+   "name": "Rebecca Shoichet",
+   "tracks": 1,
+   "country": "CA",
+   "area": "Canada",
+   "areaId": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+   "score": 100,
+   "mbid": "e14d7bbc-2392-45ad-b8b9-c05dd7c050eb",
+   "mbName": "Rebecca Shoichet"
+  },
+  "shannon chan-kent": {
+   "name": "Shannon Chan-Kent",
+   "tracks": 1,
+   "country": "CA",
+   "area": "Vancouver",
+   "areaId": "6ccc62d1-bdd8-4f08-8fae-bfaa5310e5ef",
+   "score": 100,
+   "mbid": "83d84ab9-e2ac-401d-99d6-b46026821cef",
+   "mbName": "Shannon Chan‐Kent",
+   "viaArea": true
+  },
+  "mykola leontovych": {
+   "name": "Mykola Leontovych",
+   "tracks": 1,
+   "country": null,
+   "area": "Monastyrok",
+   "areaId": "90e10981-ba20-43ee-8b0b-79a1a08cc078",
+   "score": 100,
+   "mbid": "061fb28c-b48a-46a4-b64d-f1e4b685c6e3",
+   "mbName": "Микола Леонтович"
+  },
+  "деревянные киты": {
+   "name": "Деревянные киты",
+   "tracks": 1,
+   "country": "RU",
+   "area": "Russia",
+   "areaId": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+   "score": 100,
+   "mbid": "28c5dfe0-1900-4022-b6d1-484db4bd61f0",
+   "mbName": "Деревянные киты"
+  },
+  "nikolay filipovich": {
+   "name": "Nikolay Filipovich",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "6dcf940a-0808-4113-b8ca-1f188142a799",
+   "mbName": "Nikolay Filipovich"
+  },
+  "animal collective": {
+   "name": "Animal Collective",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "0c751690-c784-4a4f-b1e4-c1de27d47581",
+   "mbName": "Animal Collective"
   }
  },
  "source": "MusicBrainz",
