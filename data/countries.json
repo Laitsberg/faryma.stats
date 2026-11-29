@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:23:31.893Z",
+ "generated": "2026-11-29T16:19:13.405Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46355,6 +46355,16 @@
    "score": 100,
    "mbid": "6e5c9532-55fa-4441-9f95-e330f15546ea",
    "mbName": "マチゲリータ"
+  },
+  "quest pistols": {
+   "name": "Quest Pistols",
+   "tracks": 1,
+   "country": "UA",
+   "area": "Ukraine",
+   "areaId": "904768d0-61ca-3c40-93ac-93adc36fef4b",
+   "score": 100,
+   "mbid": "721c7e55-8592-4fc6-9b93-6f9dc73635e4",
+   "mbName": "Quest Pistols"
   }
  },
  "source": "MusicBrainz",
