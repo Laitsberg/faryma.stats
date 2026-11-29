@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:02:38.858Z",
+ "generated": "2026-11-29T13:23:31.893Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46345,6 +46345,16 @@
    "score": 100,
    "mbid": "0c751690-c784-4a4f-b1e4-c1de27d47581",
    "mbName": "Animal Collective"
+  },
+  "machigerita": {
+   "name": "machigerita",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "6e5c9532-55fa-4441-9f95-e330f15546ea",
+   "mbName": "マチゲリータ"
   }
  },
  "source": "MusicBrainz",
