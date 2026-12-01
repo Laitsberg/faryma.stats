@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:25:55.190Z",
+ "generated": "2026-12-01T22:38:51.246Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46368,6 +46368,99 @@
   },
   "rebecca shoichet, ashleigh ball, andrea libman, shannon chan-kent & kazumi evans": {
    "name": "Rebecca Shoichet, Ashleigh Ball, Andrea Libman, Shannon Chan-Kent & Kazumi Evans",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "machinae supremacy": {
+   "name": "Machinae Supremacy",
+   "tracks": 1,
+   "country": "SE",
+   "area": "Sweden",
+   "areaId": "23d10872-f5ae-3f0c-bf55-332788a16ecb",
+   "score": 100,
+   "mbid": "22cbe400-9906-4c47-973c-b7122b23840a",
+   "mbName": "Machinae Supremacy"
+  },
+  "toshiki kadomatsu": {
+   "name": "Toshiki Kadomatsu",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "d074287e-1d8b-43f5-a2fd-58201a0b28ba",
+   "mbName": "角松敏生"
+  },
+  "dzidzio": {
+   "name": "DZIDZIO",
+   "tracks": 1,
+   "country": "UA",
+   "area": "Ukraine",
+   "areaId": "904768d0-61ca-3c40-93ac-93adc36fef4b",
+   "score": 100,
+   "mbid": "3a66da7f-13fb-4d0b-b0f7-2eede2a8e1f2",
+   "mbName": "DZIDZIO"
+  },
+  "іван попович": {
+   "name": "Іван Попович",
+   "tracks": 1,
+   "country": "UA",
+   "area": "Ukraine",
+   "areaId": "904768d0-61ca-3c40-93ac-93adc36fef4b",
+   "score": 100,
+   "mbid": "76bad4eb-a9fb-4a9a-8ef7-89e9ac47577c",
+   "mbName": "Іван Попович"
+  },
+  "capcom sound team": {
+   "name": "Capcom Sound Team",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "f217f62b-953b-4091-91b1-50c5275f473e",
+   "mbName": "Capcom Sound Team"
+  },
+  "tadayoshi makino & rei kondoh": {
+   "name": "Tadayoshi Makino & Rei Kondoh",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "shion wakayama": {
+   "name": "Shion Wakayama",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "4a403e06-3294-424c-aa5e-a1c76427f0f7",
+   "mbName": "若山詩音"
+  },
+  "оля и монстр": {
+   "name": "Оля и Монстр",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "dcdb5388-1bc9-4631-b1d0-d9b5a55edce5",
+   "mbName": "Оля и Монстр"
+  },
+  "han.irl ˂3": {
+   "name": "han.irl ˂3",
+   "tracks": 1,
+   "country": "US",
+   "area": "Los Angeles",
+   "areaId": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+   "score": 100,
+   "mbid": "e0bf12e1-5ddf-43e0-a4ba-08c3d5c42b24",
+   "mbName": "han.irl <3",
+   "viaArea": true
+  },
+  "machigerita-p": {
+   "name": "Machigerita-P",
    "tracks": 1,
    "country": null,
    "score": 0
