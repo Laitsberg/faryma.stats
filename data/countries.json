@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:38:51.246Z",
+ "generated": "2026-12-04T05:13:12.766Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46464,6 +46464,88 @@
    "tracks": 1,
    "country": null,
    "score": 0
+  },
+  "tomoya tabuchi": {
+   "name": "Tomoya Tabuchi",
+   "tracks": 5,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "f0a525ed-c5a0-4fb0-99ae-cfc18b38f116",
+   "mbName": "田淵智也"
+  },
+  "standardbeppe": {
+   "name": "StandardBeppe",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "hironobu kageyama": {
+   "name": "Hironobu Kageyama",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "4f764abb-ba0b-4ace-8e50-f9a97728d53e",
+   "mbName": "影山ヒロノブ"
+  },
+  "masaaki endoh": {
+   "name": "Masaaki Endoh",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "0509b5ee-ad22-43a6-8909-4473a7f3efc0",
+   "mbName": "遠藤正明"
+  },
+  "elk road": {
+   "name": "Elk Road",
+   "tracks": 1,
+   "country": "AU",
+   "area": "Australia",
+   "areaId": "106e0bec-b638-3b37-b731-f53d507dc00e",
+   "score": 100,
+   "mbid": "f345c610-3194-4042-8727-f8e441e22dfe",
+   "mbName": "Elk Road"
+  },
+  "kei sugawara": {
+   "name": "Kei Sugawara",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "adb3c834-8387-423f-a75b-ddaefaa60357",
+   "mbName": "菅原圭"
+  },
+  "re:make": {
+   "name": "RE:MAKE",
+   "tracks": 1,
+   "country": "GB",
+   "area": "United Kingdom",
+   "areaId": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+   "score": 100,
+   "mbid": "4e2714e0-b2a6-4f04-9a1e-dbc2cd08ad2b",
+   "mbName": "RE:MAKE"
+  },
+  "jeremy jordan & eden espinosa & mandy moore & zachary levi & clancy brown & sean hayes & diedrich bader": {
+   "name": "Jeremy Jordan & Eden Espinosa & Mandy Moore & Zachary Levi & Clancy Brown & Sean Hayes & Diedrich Bader",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "burial": {
+   "name": "Burial",
+   "tracks": 1,
+   "country": "GB",
+   "area": "United Kingdom",
+   "areaId": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+   "score": 100,
+   "mbid": "b068d41f-855d-4426-9ff7-f79b094441ff",
+   "mbName": "The Burial"
   }
  },
  "source": "MusicBrainz",
