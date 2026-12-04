@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:13:12.766Z",
+ "generated": "2026-12-04T16:00:22.336Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46546,6 +46546,24 @@
    "score": 100,
    "mbid": "b068d41f-855d-4426-9ff7-f79b094441ff",
    "mbName": "The Burial"
+  },
+  "jeremy jordan, eden espinosa, mandy moore, zachary levi, clancy brown, sean hayes & diedrich bader": {
+   "name": "Jeremy Jordan, Eden Espinosa, Mandy Moore, Zachary Levi, Clancy Brown, Sean Hayes & Diedrich Bader",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "kouhei amasaki, chiwa saito & tomokazu sugita": {
+   "name": "Kouhei Amasaki, Chiwa Saito & Tomokazu Sugita",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "theodor bastard & театр яда": {
+   "name": "Theodor Bastard & Театр Яда",
+   "tracks": 1,
+   "country": null,
+   "score": 0
   }
  },
  "source": "MusicBrainz",
