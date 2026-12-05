@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:00:22.336Z",
+ "generated": "2026-12-05T18:46:31.708Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46564,6 +46564,63 @@
    "tracks": 1,
    "country": null,
    "score": 0
+  },
+  "genesis vii": {
+   "name": "Genesis VII",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "x-fusion": {
+   "name": "X-Fusion",
+   "tracks": 1,
+   "country": "DE",
+   "area": "Germany",
+   "areaId": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+   "score": 100,
+   "mbid": "1533a61d-4744-4339-bdf5-970e2c8e036c",
+   "mbName": "X-Fusion"
+  },
+  "comus": {
+   "name": "Comus",
+   "tracks": 1,
+   "country": "GB",
+   "area": "United Kingdom",
+   "areaId": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+   "score": 100,
+   "mbid": "b8570b23-8936-4578-9f8a-612a8215aa2f",
+   "mbName": "Comus"
+  },
+  "flying lotus": {
+   "name": "Flying Lotus",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "fc7376fe-1a6f-4414-b4a7-83f50ed59c92",
+   "mbName": "Flying Lotus"
+  },
+  "kat leon": {
+   "name": "Kat Leon",
+   "tracks": 1,
+   "country": "US",
+   "area": "Los Angeles",
+   "areaId": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+   "score": 100,
+   "mbid": "559499f6-9689-4ee2-98c5-81da8c35d12f",
+   "mbName": "Kat Leon",
+   "viaArea": true
+  },
+  "aisagasu eye shadow": {
+   "name": "Aisagasu eye shadow",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "26aee5e8-a448-4b7e-b5f2-bd7da429c929",
+   "mbName": "愛探眼影"
   }
  },
  "source": "MusicBrainz",
