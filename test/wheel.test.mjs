@@ -159,6 +159,36 @@ test('длительность вращения слушается', async () =>
   }
 });
 
+test('под конец колесо видимо доползает, а не стоит', async () => {
+  /* Зрители жаловались, что колесо «слишком быстро останавливается» и
+     нет момента «кто же выпадет»: прежнее замедление последние секунды
+     сдвигало колесо на доли сектора — глазу оно уже стояло. Записываем
+     угол каждый кадр и смотрим, сколько секторов колесо прошло за
+     последние две секунды и за последнюю. Десять имён, шесть секунд —
+     обычный случай на стриме. */
+  const N = 10;
+  await page.fill('#names', Array.from({ length: N }, (_, i) => 'и' + i).join('\n'));
+  await page.click('#spinTime [data-sec="6"]');
+  await page.waitForTimeout(300);
+  await page.evaluate(() => {
+    window.__углы = []; window.__стоп = false;
+    const писать = t => { window.__углы.push([t, УГОЛ]); if (!window.__стоп) requestAnimationFrame(писать); };
+    requestAnimationFrame(писать);
+  });
+  await page.click('#spin');
+  await page.waitForFunction(() => !document.getElementById('out').hidden, null, { timeout: 25000 });
+  const углы = await page.evaluate(() => { window.__стоп = true; return window.__углы; });
+  // после остановки запись ещё идёт пару кадров — конец там, где угол замер
+  const конец = углы.find(([, у]) => у === углы.at(-1)[1]);
+  const угол = до => (углы.findLast(([t]) => t <= конец[0] - до) || углы[0])[1];
+  const шаг = Math.PI * 2 / N;
+  const за2 = (конец[1] - угол(2000)) / шаг, за1 = (конец[1] - угол(1000)) / шаг;
+  assert.ok(за2 >= 2, `за последние 2 с прошло ${за2.toFixed(2)} сектора — колесо уже «стоит»`);
+  assert.ok(за1 >= 0.5, `за последнюю секунду прошло ${за1.toFixed(2)} сектора`);
+  // и не проносится: под конец имена должно быть можно прочесть
+  assert.ok(за1 <= 2.5, `за последнюю секунду пролетело ${за1.toFixed(2)} сектора`);
+});
+
 test('выбранная длительность переживает перезагрузку', async () => {
   await page.click('#spinTime [data-sec="15"]');
   await page.reload({ waitUntil: 'networkidle' });
