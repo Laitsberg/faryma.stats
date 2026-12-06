@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T21:20:26.516Z",
+ "generated": "2026-12-06T16:26:14.861Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46641,6 +46641,46 @@
    "score": 100,
    "mbid": "1e3b5481-9971-40c2-bfee-f75a61e36e70",
    "mbName": "Blood Cultures"
+  },
+  "maromaro": {
+   "name": "Maromaro",
+   "tracks": 1,
+   "country": null,
+   "area": "Łódź",
+   "areaId": "71ce186a-285d-4c01-b863-6e46bf10e249",
+   "score": 100,
+   "mbid": "b3add781-5731-4a37-af28-2ca3dd3c2c36",
+   "mbName": "Maromaro"
+  },
+  "wonderlands×showtime": {
+   "name": "Wonderlands×Showtime",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "67d14c7f-310c-4ed9-97de-2f81cf51ce16",
+   "mbName": "ワンダーランズ×ショウタイム"
+  },
+  "mikky ekko": {
+   "name": "Mikky Ekko",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "ff4fc9b6-bdcd-44ee-b053-c1ccbe47fe4b",
+   "mbName": "Mikky Ekko"
+  },
+  "denkishiki karen ongaku shuudan": {
+   "name": "Denkishiki Karen Ongaku Shuudan",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "3014ba57-e0da-4493-8fc3-3db47f0d2168",
+   "mbName": "電気式華憐音楽集団"
   }
  },
  "source": "MusicBrainz",
@@ -46923,6 +46963,8 @@
   "85cfb970-3954-432e-a9ba-658e097c9772": "RU",
   "5fd94a22-dde4-4d39-836c-d4116d1c8da1": "RU",
   "61b6a12e-4751-4fe3-b40d-ecb84f29736c": "GB",
-  "2ba0ea6a-2f38-495a-a6b3-9241ff674480": "GB"
+  "2ba0ea6a-2f38-495a-a6b3-9241ff674480": "GB",
+  "fd800799-e76a-49cd-a3d8-599aa1570f5e": null,
+  "71ce186a-285d-4c01-b863-6e46bf10e249": null
  }
 }
