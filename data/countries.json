@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:26:14.861Z",
+ "generated": "2026-12-06T18:44:16.730Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46681,6 +46681,58 @@
    "score": 100,
    "mbid": "3014ba57-e0da-4493-8fc3-3db47f0d2168",
    "mbName": "電気式華憐音楽集団"
+  },
+  "johann sebastian bach": {
+   "name": "Johann Sebastian Bach",
+   "tracks": 1,
+   "country": "DE",
+   "area": "Germany",
+   "areaId": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+   "score": 100,
+   "mbid": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+   "mbName": "Johann Sebastian Bach"
+  },
+  "the dillinger escape plan": {
+   "name": "The Dillinger Escape Plan",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "1bc41dff-5397-4c53-bb50-469d2c277197",
+   "mbName": "The Dillinger Escape Plan"
+  },
+  "toby fox & trevor alan gomes": {
+   "name": "Toby Fox & Trevor Alan Gomes",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "sam lee & daniel pemberton": {
+   "name": "Sam Lee & Daniel Pemberton",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "tvxq": {
+   "name": "TVXQ",
+   "tracks": 1,
+   "country": "KR",
+   "area": "South Korea",
+   "areaId": "b9f7d640-46e8-313e-b158-ded6d18593b3",
+   "score": 100,
+   "mbid": "05cbaf37-6dc2-4f71-a0ce-d633447d90c3",
+   "mbName": "東方神起"
+  },
+  "gabriela robin": {
+   "name": "Gabriela Robin",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "7b36bd95-064e-4501-8027-5bcdb9f4c0d3",
+   "mbName": "Gabriela Robin"
   }
  },
  "source": "MusicBrainz",
