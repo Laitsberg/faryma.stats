@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:44:16.730Z",
+ "generated": "2026-12-06T21:21:30.372Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46733,6 +46733,66 @@
    "score": 100,
    "mbid": "7b36bd95-064e-4501-8027-5bcdb9f4c0d3",
    "mbName": "Gabriela Robin"
+  },
+  "team spirit": {
+   "name": "Team Spirit",
+   "tracks": 1,
+   "country": "NO",
+   "area": "Norway",
+   "areaId": "6743d351-6f37-3049-9724-5041161fff4d",
+   "score": 100,
+   "mbid": "ea5cbaa2-1a3d-40d1-8c39-c9e227e0c6ab",
+   "mbName": "Team Spirit"
+  },
+  "bbno$": {
+   "name": "bbno$",
+   "tracks": 1,
+   "country": "CA",
+   "area": "Canada",
+   "areaId": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+   "score": 100,
+   "mbid": "27638856-79a1-4495-b7da-1912899560c7",
+   "mbName": "bbno$"
+  },
+  "nizkiz": {
+   "name": "NizKiz",
+   "tracks": 1,
+   "country": null,
+   "area": "Mogilyov",
+   "areaId": "b1330c44-b2d9-49e8-8ff9-1cdaa34670e3",
+   "score": 100,
+   "mbid": "d18546e8-96b1-4b64-ae14-c6e6edc3ec20",
+   "mbName": "Nizkiz"
+  },
+  "randy edelman": {
+   "name": "Randy Edelman",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "7cbdfc61-30a9-4f17-b2fc-dcae3757adba",
+   "mbName": "Randy Edelman"
+  },
+  "yaffle": {
+   "name": "Yaffle",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "803d5ef0-a561-480d-a140-2bed7a6e14d6",
+   "mbName": "Yaffle"
+  },
+  "fabienne debarre": {
+   "name": "Fabienne Debarre",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "e5663439-8a61-4410-a0df-edd23f5f5472",
+   "mbName": "Fabienne Débarre"
   }
  },
  "source": "MusicBrainz",
@@ -47017,6 +47077,7 @@
   "61b6a12e-4751-4fe3-b40d-ecb84f29736c": "GB",
   "2ba0ea6a-2f38-495a-a6b3-9241ff674480": "GB",
   "fd800799-e76a-49cd-a3d8-599aa1570f5e": null,
-  "71ce186a-285d-4c01-b863-6e46bf10e249": null
+  "71ce186a-285d-4c01-b863-6e46bf10e249": null,
+  "b1330c44-b2d9-49e8-8ff9-1cdaa34670e3": null
  }
 }
