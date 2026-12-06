@@ -189,6 +189,39 @@ test('под конец колесо видимо доползает, а не с
   assert.ok(за1 <= 2.5, `за последнюю секунду пролетело ${за1.toFixed(2)} сектора`);
 });
 
+test('лупа не дёргается в миг остановки', async () => {
+  /* Колесо встаёт в случайную точку сектора, а лупа в покое ставила
+     имя ровно в рамку — в момент остановки строка прыгала на треть
+     высоты, зрители это заметили. Сравниваем положение строки под
+     прицелом в последнем кадре вращения и после объявления. Пять
+     прогонов — точка остановки случайная, край может не выпасть сразу. */
+  await page.fill('#names', Array.from({ length: 12 }, (_, i) => 'л' + i).join('\n'));
+  await page.click('#spinTime [data-sec="3"]');
+  await page.waitForTimeout(300);
+  const сдвиг = () => {
+    const m = /translateY\((-?[\d.]+)px\)/.exec(document.querySelector('.wheel-zoom-row.on').style.transform);
+    return m ? +m[1] : NaN;
+  };
+  for (let раз = 0; раз < 5; раз++) {
+    await page.evaluate(сд => {
+      window.__пос = null; window.__стоп = false;
+      const f = new Function('return (' + сд + ')()');
+      const писать = () => { if (КРУТИМ) window.__пос = f(); if (!window.__стоп) requestAnimationFrame(писать); };
+      requestAnimationFrame(писать);
+    }, сдвиг.toString());
+    await page.click('#spin');
+    await page.waitForFunction(() => !document.getElementById('out').hidden, null, { timeout: 25000 });
+    await page.waitForTimeout(200);
+    const { вКонце, вПокое } = await page.evaluate(сд => {
+      window.__стоп = true;
+      return { вКонце: window.__пос, вПокое: new Function('return (' + сд + ')()')() };
+    }, сдвиг.toString());
+    assert.ok(Math.abs(вКонце - вПокое) <= 1.5,
+      `строка под прицелом прыгнула с ${вКонце}px на ${вПокое}px`);
+  }
+  await page.click('#spinTime [data-sec="6"]');
+});
+
 test('выбранная длительность переживает перезагрузку', async () => {
   await page.click('#spinTime [data-sec="15"]');
   await page.reload({ waitUntil: 'networkidle' });
