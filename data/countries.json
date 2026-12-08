@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:21:30.372Z",
+ "generated": "2026-12-08T19:35:48.211Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46793,6 +46793,48 @@
    "score": 100,
    "mbid": "e5663439-8a61-4410-a0df-edd23f5f5472",
    "mbName": "Fabienne Débarre"
+  },
+  "takafumi imamura": {
+   "name": "Takafumi Imamura",
+   "tracks": 2,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "3706363f-4c43-4d59-ba18-741e35604e30",
+   "mbName": "今村貴文"
+  },
+  "paula kaye gerhold": {
+   "name": "Paula Kaye Gerhold",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "a2c427b1-1f63-4b1f-b629-1c48a969d156",
+   "mbName": "Paula Kaye Gerhold"
+  },
+  "masayoshi soken, daiki ishikawa, saya yasaki & justin frieden": {
+   "name": "Masayoshi Soken, Daiki Ishikawa, Saya Yasaki & Justin Frieden",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "daiki ishikawa": {
+   "name": "Daiki Ishikawa",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "845f9356-8ea4-48a3-bde1-df7c6cb7476e",
+   "mbName": "石川大樹"
+  },
+  "ayumi murata": {
+   "name": "Ayumi Murata",
+   "tracks": 1,
+   "country": null,
+   "score": 0
   }
  },
  "source": "MusicBrainz",
