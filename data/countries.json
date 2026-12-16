@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:54:58.292Z",
+ "generated": "2026-12-16T21:48:25.627Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46913,6 +46913,16 @@
    "score": 100,
    "mbid": "a35237a0-4f47-40a6-b6f3-1e786db23402",
    "mbName": "Rod Stewart"
+  },
+  "minami kuribayashi": {
+   "name": "Minami Kuribayashi",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "d7218666-b9e2-420f-b24f-378ba6a0e067",
+   "mbName": "栗林みな実"
   }
  },
  "source": "MusicBrainz",
