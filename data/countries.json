@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:02:50.817Z",
+ "generated": "2026-12-16T19:54:58.292Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46883,6 +46883,36 @@
    "tracks": 1,
    "country": null,
    "score": 0
+  },
+  "savia andina": {
+   "name": "Savia Andina",
+   "tracks": 1,
+   "country": "BO",
+   "area": "Bolivia",
+   "areaId": "a5aed4a3-8ce1-3ab3-bfee-b008cff6b857",
+   "score": 100,
+   "mbid": "0ec55c00-c329-455f-a1ec-faf968106136",
+   "mbName": "Savia Andina"
+  },
+  "satoru kousaki": {
+   "name": "Satoru Kousaki",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "557e6938-404b-4332-a169-bec2b77fe05b",
+   "mbName": "神前暁"
+  },
+  "rod stewart": {
+   "name": "Rod Stewart",
+   "tracks": 1,
+   "country": "GB",
+   "area": "United Kingdom",
+   "areaId": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+   "score": 100,
+   "mbid": "a35237a0-4f47-40a6-b6f3-1e786db23402",
+   "mbName": "Rod Stewart"
   }
  },
  "source": "MusicBrainz",
