@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:56:08.557Z",
+ "generated": "2026-12-16T18:02:50.817Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46857,6 +46857,32 @@
    "score": 100,
    "mbid": "98a1e0ab-35fa-40dd-b62c-9fda46fdb061",
    "mbName": "Beartooth"
+  },
+  "william kevin anderson": {
+   "name": "William Kevin Anderson",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "9528adc9-8d33-4372-8d68-859166d4d34e",
+   "mbName": "William Anderson"
+  },
+  "maisondes": {
+   "name": "MAISONdes",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "5005beb6-9da2-48ba-bfd9-aa8ddc6d0117",
+   "mbName": "MAISONdes"
+  },
+  "kobo kanaeru & kasane teto": {
+   "name": "Kobo Kanaeru & Kasane Teto",
+   "tracks": 1,
+   "country": null,
+   "score": 0
   }
  },
  "source": "MusicBrainz",
