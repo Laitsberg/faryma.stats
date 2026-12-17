@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:31:13.796Z",
+ "generated": "2026-12-17T18:33:08.856Z",
  "artists": {
   "7": {
    "name": "7",
@@ -46953,6 +46953,73 @@
   },
   "polnalyubvi & haruka tomatsu": {
    "name": "polnalyubvi & Haruka Tomatsu",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "yoshihisa kato": {
+   "name": "Yoshihisa Kato",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "e7bc5ac0-2492-47cb-b31f-7d77b6a8c560",
+   "mbName": "加藤慶"
+  },
+  "showtaro morikubo": {
+   "name": "Showtaro Morikubo",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "b8953211-145c-4739-80a7-acb4be514009",
+   "mbName": "森久保祥太郎"
+  },
+  "флорида": {
+   "name": "Флорида",
+   "tracks": 1,
+   "country": "RU",
+   "area": "Moscow",
+   "areaId": "f310740c-ad62-48c0-839b-e86581b9f464",
+   "score": 100,
+   "mbid": "36473fde-f237-4d94-83ef-68e9ceb5f2fc",
+   "mbName": "Флорида",
+   "viaArea": true
+  },
+  "wild child bound": {
+   "name": "WILD CHILD BOUND",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "89ce8bd6-6ac6-4b86-a62d-ff2048e466a5",
+   "mbName": "WILD CHILD BOUND"
+  },
+  "jing wen": {
+   "name": "Jing Wen",
+   "tracks": 1,
+   "country": "DE",
+   "area": "Germany",
+   "areaId": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+   "score": 100,
+   "mbid": "44c6e301-a53e-4d9a-a118-22ffae995040",
+   "mbName": "Jing Wen"
+  },
+  "mirei": {
+   "name": "MIREI",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "0567d0ba-2f1e-4c6a-8fc9-cf7819eb7b79",
+   "mbName": "Mirei"
+  },
+  "meiji ishin denki shoujo gakudan": {
+   "name": "Meiji Ishin Denki Shoujo Gakudan",
    "tracks": 1,
    "country": null,
    "score": 0
