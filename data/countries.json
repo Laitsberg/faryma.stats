@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:33:08.856Z",
+ "generated": "2026-12-18T10:33:10.955Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47023,6 +47023,53 @@
    "tracks": 1,
    "country": null,
    "score": 0
+  },
+  "marc anthony": {
+   "name": "Marc Anthony",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "25607613-aceb-445a-8519-83a2ee0f8402",
+   "mbName": "Marc Anthony"
+  },
+  "hoyo-mix & mirei touyama": {
+   "name": "HOYO-MiX & Mirei Touyama",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "meiji electric girls band": {
+   "name": "Meiji Electric Girls Band",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "59ccbdc3-a6bf-4370-bb49-28885d22a87d",
+   "mbName": "明滋維新電氣少女樂團"
+  },
+  "seb lowe": {
+   "name": "Seb Lowe",
+   "tracks": 1,
+   "country": "GB",
+   "area": "Greater Manchester",
+   "areaId": "a769ad5b-0988-4963-b480-4f91e33f2beb",
+   "score": 100,
+   "mbid": "1b741c78-a619-4102-a12b-74330b195538",
+   "mbName": "Seb Lowe",
+   "viaArea": true
+  },
+  "settlers": {
+   "name": "Settlers",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "12bc037f-4e84-4121-9b32-01df7533d1df",
+   "mbName": "SETTLERS"
   }
  },
  "source": "MusicBrainz",
