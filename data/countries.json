@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:33:10.955Z",
+ "generated": "2026-12-19T17:41:13.315Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47070,6 +47070,22 @@
    "score": 100,
    "mbid": "12bc037f-4e84-4121-9b32-01df7533d1df",
    "mbName": "SETTLERS"
+  },
+  "allan holdsworth & gordon beck": {
+   "name": "Allan Holdsworth & Gordon Beck",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "ian michael g pitter": {
+   "name": "Ian Michael G Pitter",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "3b602b2a-1e2d-49d2-bc09-a318f50b7f4c",
+   "mbName": "Ian Michael G Pitter"
   }
  },
  "source": "MusicBrainz",
