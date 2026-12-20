@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:41:13.315Z",
+ "generated": "2026-12-20T10:09:43.854Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47086,6 +47086,69 @@
    "score": 100,
    "mbid": "3b602b2a-1e2d-49d2-bc09-a318f50b7f4c",
    "mbName": "Ian Michael G Pitter"
+  },
+  "charli xcx": {
+   "name": "Charli XCX",
+   "tracks": 1,
+   "country": "GB",
+   "area": "England",
+   "areaId": "9d5dd675-3cf4-4296-9e39-67865ebee758",
+   "score": 100,
+   "mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
+   "mbName": "Charli xcx",
+   "viaArea": true
+  },
+  "taeko onuki": {
+   "name": "Taeko Onuki",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "8370abe0-dbe1-48f4-99d5-6646ff2d8264",
+   "mbName": "大貫妙子"
+  },
+  "lime": {
+   "name": "Lime",
+   "tracks": 1,
+   "country": null,
+   "area": "Brighton",
+   "areaId": "16fe6dbc-b7aa-4935-a150-5d90660af8a5",
+   "score": 100,
+   "mbid": "47d7fd0d-6598-43a0-b7b3-39bfff0d3ce4",
+   "mbName": "Lime Garden"
+  },
+  "kousuke yamashita": {
+   "name": "Kousuke Yamashita",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "uinyasu": {
+   "name": "Uinyasu",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "61c9a14b-8751-4aae-b37c-183fe9ae20ad",
+   "mbName": "ういにゃす"
+  },
+  "occhoko bunny": {
+   "name": "Occhoko Bunny",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "fb98ceda-9cfa-4db1-826c-4939edae16c6",
+   "mbName": "おっちょこバニー"
+  },
+  "вилена соколова": {
+   "name": "Вилена Соколова",
+   "tracks": 1,
+   "country": null,
+   "score": 0
   }
  },
  "source": "MusicBrainz",
