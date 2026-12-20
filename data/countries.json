@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:09:43.854Z",
+ "generated": "2026-12-20T15:40:50.316Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47146,6 +47146,12 @@
   },
   "вилена соколова": {
    "name": "Вилена Соколова",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "kan sawada": {
+   "name": "Kan Sawada",
    "tracks": 1,
    "country": null,
    "score": 0
