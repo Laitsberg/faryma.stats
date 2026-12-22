@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:32:40.018Z",
+ "generated": "2026-12-22T19:56:56.669Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47193,6 +47193,26 @@
    "score": 100,
    "mbid": "cd39a0cf-a1e7-4716-b0f5-5bf659113cd3",
    "mbName": "YoB3l"
+  },
+  "lcd soundsystem": {
+   "name": "LCD Soundsystem",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "2aaf7396-6ab8-40f3-9776-a41c42c8e26b",
+   "mbName": "LCD Soundsystem"
+  },
+  "pedro macedo camacho": {
+   "name": "Pedro Macedo Camacho",
+   "tracks": 1,
+   "country": "PT",
+   "area": "Portugal",
+   "areaId": "781b0c54-3d54-362d-a941-8a617def4992",
+   "score": 100,
+   "mbid": "b2ff37d7-a14e-47a2-a54c-3992ee1d1b2f",
+   "mbName": "Pedro Macedo Camacho"
   }
  },
  "source": "MusicBrainz",
