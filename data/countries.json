@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:56:56.669Z",
+ "generated": "2026-12-23T11:28:48.647Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47213,6 +47213,32 @@
    "score": 100,
    "mbid": "b2ff37d7-a14e-47a2-a54c-3992ee1d1b2f",
    "mbName": "Pedro Macedo Camacho"
+  },
+  "studio eim & yob3l": {
+   "name": "Studio EIM & YoB3l",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "mito": {
+   "name": "Mito",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "a5eeee8f-88b3-4a6e-952c-e05fc9991cc6",
+   "mbName": "Mito"
+  },
+  "kate couriel": {
+   "name": "Kate Couriel",
+   "tracks": 1,
+   "country": "GB",
+   "area": "United Kingdom",
+   "areaId": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+   "score": 100,
+   "mbid": "d42cf72b-7815-4370-b7dd-f6236f898c1a",
+   "mbName": "Kate Couriel"
   }
  },
  "source": "MusicBrainz",
