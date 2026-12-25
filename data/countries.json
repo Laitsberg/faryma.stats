@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:35:57.478Z",
+ "generated": "2026-12-25T11:31:01.267Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47314,6 +47314,16 @@
    "tracks": 1,
    "country": null,
    "score": 0
+  },
+  "sophie powers": {
+   "name": "Sophie Powers",
+   "tracks": 1,
+   "country": "CA",
+   "area": "Canada",
+   "areaId": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+   "score": 100,
+   "mbid": "60b05240-a42c-4617-bba9-06a40c730ea6",
+   "mbName": "Sophie Powers"
   }
  },
  "source": "MusicBrainz",
