@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:31:01.267Z",
+ "generated": "2026-12-25T14:50:14.797Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47324,6 +47324,18 @@
    "score": 100,
    "mbid": "60b05240-a42c-4617-bba9-06a40c730ea6",
    "mbName": "Sophie Powers"
+  },
+  "clara maddux, vasily nikolaev & rj lake": {
+   "name": "Clara Maddux, Vasily Nikolaev & RJ Lake",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "rj pasin & sophie powers": {
+   "name": "RJ Pasin & Sophie Powers",
+   "tracks": 1,
+   "country": null,
+   "score": 0
   }
  },
  "source": "MusicBrainz",
