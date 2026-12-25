@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:50:14.797Z",
+ "generated": "2026-12-25T17:13:46.548Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47336,6 +47336,26 @@
    "tracks": 1,
    "country": null,
    "score": 0
+  },
+  "akb48": {
+   "name": "AKB48",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "be547bca-8718-4762-bf1b-34a3bdb4938f",
+   "mbName": "AKB48"
+  },
+  "lauren christy": {
+   "name": "Lauren Christy",
+   "tracks": 1,
+   "country": "GB",
+   "area": "United Kingdom",
+   "areaId": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+   "score": 100,
+   "mbid": "7403c270-b384-45d6-a1f0-e01e308fa06b",
+   "mbName": "Lauren Christy"
   }
  },
  "source": "MusicBrainz",
