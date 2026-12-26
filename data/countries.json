@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:58:25.920Z",
+ "generated": "2026-12-26T16:21:02.898Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47362,6 +47362,22 @@
    "tracks": 1,
    "country": null,
    "score": 0
+  },
+  "meret giddy & kyle wright": {
+   "name": "Meret Giddy & Kyle Wright",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "zhanulka": {
+   "name": "zhanulka",
+   "tracks": 1,
+   "country": "UA",
+   "area": "Ukraine",
+   "areaId": "904768d0-61ca-3c40-93ac-93adc36fef4b",
+   "score": 100,
+   "mbid": "2bb8b32b-d93c-4faa-8107-bffeea165231",
+   "mbName": "zhanulka"
   }
  },
  "source": "MusicBrainz",
