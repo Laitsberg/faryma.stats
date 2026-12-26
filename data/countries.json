@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:21:02.898Z",
+ "generated": "2026-12-26T18:12:47.242Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47378,6 +47378,26 @@
    "score": 100,
    "mbid": "2bb8b32b-d93c-4faa-8107-bffeea165231",
    "mbName": "zhanulka"
+  },
+  "alison wonderland": {
+   "name": "Alison Wonderland",
+   "tracks": 1,
+   "country": "AU",
+   "area": "Australia",
+   "areaId": "106e0bec-b638-3b37-b731-f53d507dc00e",
+   "score": 100,
+   "mbid": "a6a4960c-dafe-43ea-b431-7d2dddd8cc1e",
+   "mbName": "Alison Wonderland"
+  },
+  "wayne coyne": {
+   "name": "Wayne Coyne",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "3605db12-f361-4bbf-8aba-e258ad310561",
+   "mbName": "Wayne Coyne"
   }
  },
  "source": "MusicBrainz",
