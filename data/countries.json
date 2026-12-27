@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:12:47.242Z",
+ "generated": "2026-12-27T11:10:46.531Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47398,6 +47398,107 @@
    "score": 100,
    "mbid": "3605db12-f361-4bbf-8aba-e258ad310561",
    "mbName": "Wayne Coyne"
+  },
+  "night verses": {
+   "name": "Night Verses",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "a61d862c-2714-47a7-b68b-2870a753f4a8",
+   "mbName": "Night Verses"
+  },
+  "ateez": {
+   "name": "ATEEZ",
+   "tracks": 1,
+   "country": "KR",
+   "area": "South Korea",
+   "areaId": "b9f7d640-46e8-313e-b158-ded6d18593b3",
+   "score": 100,
+   "mbid": "cf0dbc16-4e24-4957-b5b4-955c8978f690",
+   "mbName": "ATEEZ"
+  },
+  "alluvial": {
+   "name": "Alluvial",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "f727c73c-db1d-4ce0-a9b5-6fc1bf982dd3",
+   "mbName": "Alluvial"
+  },
+  "breimen": {
+   "name": "BREIMEN",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "da9a85b1-d63e-4f6f-a868-45823c330c04",
+   "mbName": "BREIMEN"
+  },
+  "moreru": {
+   "name": "moreru",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "5b0b6c1b-aef4-47c0-8cee-203223dee319",
+   "mbName": "moreru"
+  },
+  "yuki suzuki": {
+   "name": "Yuki Suzuki",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "c67020f8-1804-4da7-8687-e8b1b965d42e",
+   "mbName": "Yuki Suzuki"
+  },
+  "sandra": {
+   "name": "Sandra",
+   "tracks": 1,
+   "country": "DE",
+   "area": "Germany",
+   "areaId": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+   "score": 100,
+   "mbid": "9809d784-037f-46e7-8d2d-7ecad897f355",
+   "mbName": "Sandra"
+  },
+  "hiroshi yamaguchi": {
+   "name": "Hiroshi Yamaguchi",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "802d950e-bd1d-426d-8d42-b7872f4409eb",
+   "mbName": "Hiroshi, Yamaguchi"
+  },
+  "axel boy": {
+   "name": "Axel Boy",
+   "tracks": 1,
+   "country": "GB",
+   "area": "Bristol",
+   "areaId": "40d758a4-b7c2-40f3-b439-5efbd2a3b038",
+   "score": 100,
+   "mbid": "023e2136-b30e-4488-8ed3-f54eebe385ec",
+   "mbName": "Axel Boy",
+   "viaArea": true
+  },
+  "mejibray": {
+   "name": "MEJIBRAY",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "654f84d3-a94f-4d55-9364-7e6de8c861ed",
+   "mbName": "MEJIBRAY"
   }
  },
  "source": "MusicBrainz",
