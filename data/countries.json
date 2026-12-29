@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:58:33.108Z",
+ "generated": "2026-12-29T20:53:32.902Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47529,6 +47529,46 @@
    "score": 100,
    "mbid": "d863e16e-8811-4182-a168-4d85da239d79",
    "mbName": "Cory Rooney"
+  },
+  "new candys": {
+   "name": "New Candys",
+   "tracks": 1,
+   "country": "IT",
+   "area": "Italy",
+   "areaId": "c6500277-9a3d-349b-bf30-41afdbf42add",
+   "score": 100,
+   "mbid": "84479d17-7492-40c2-b37e-91db55705ee8",
+   "mbName": "New Candys"
+  },
+  "simon viklund": {
+   "name": "Simon Viklund",
+   "tracks": 1,
+   "country": "SE",
+   "area": "Sweden",
+   "areaId": "23d10872-f5ae-3f0c-bf55-332788a16ecb",
+   "score": 100,
+   "mbid": "b18931e0-eca8-4b53-b95f-971baea7fd78",
+   "mbName": "Simon Viklund"
+  },
+  "pete gold": {
+   "name": "Pete Gold",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "58cea21f-48f4-4d78-85c3-85d591390432",
+   "mbName": "Pete Gold"
+  },
+  "дмитрий шостакович": {
+   "name": "Дмитрий Шостакович",
+   "tracks": 1,
+   "country": "RU",
+   "area": "Russia",
+   "areaId": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+   "score": 100,
+   "mbid": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+   "mbName": "Дмитрий Дмитриевич Шостакович"
   }
  },
  "source": "MusicBrainz",
