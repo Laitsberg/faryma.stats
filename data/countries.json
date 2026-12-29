@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:10:46.531Z",
+ "generated": "2026-12-29T17:58:33.108Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47499,6 +47499,36 @@
    "score": 100,
    "mbid": "654f84d3-a94f-4d55-9364-7e6de8c861ed",
    "mbName": "MEJIBRAY"
+  },
+  "tsuneo imahori": {
+   "name": "Tsuneo Imahori",
+   "tracks": 1,
+   "country": "JP",
+   "area": "Japan",
+   "areaId": "2db42837-c832-3c27-b4a3-08198f75693c",
+   "score": 100,
+   "mbid": "72ef0483-e94b-4da1-aee6-cd39586bb4cf",
+   "mbName": "今堀恒雄"
+  },
+  "let's eat grandma": {
+   "name": "Let's Eat Grandma",
+   "tracks": 1,
+   "country": "GB",
+   "area": "United Kingdom",
+   "areaId": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+   "score": 100,
+   "mbid": "4dc4935e-1d04-41f0-99aa-ec449b8c5fc7",
+   "mbName": "Let’s Eat Grandma"
+  },
+  "rooney": {
+   "name": "Rooney",
+   "tracks": 1,
+   "country": "US",
+   "area": "United States",
+   "areaId": "489ce91b-6658-3307-9877-795b68554c98",
+   "score": 100,
+   "mbid": "d863e16e-8811-4182-a168-4d85da239d79",
+   "mbName": "Cory Rooney"
   }
  },
  "source": "MusicBrainz",
