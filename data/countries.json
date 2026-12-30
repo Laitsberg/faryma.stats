@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:55:10.384Z",
+ "generated": "2026-12-30T15:17:01.453Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47612,6 +47612,22 @@
   },
   "patterns": {
    "name": "Patterns",
+   "tracks": 1,
+   "country": "FR",
+   "area": "France",
+   "areaId": "08310658-51eb-3801-80de-5a0739207115",
+   "score": 100,
+   "mbid": "90f16d42-60ba-4b70-b16e-edd83c8827d5",
+   "mbName": "Pretty Patterns"
+  },
+  "artplant": {
+   "name": "Artplant",
+   "tracks": 1,
+   "country": null,
+   "score": 0
+  },
+  "pretty patterns": {
+   "name": "Pretty Patterns",
    "tracks": 1,
    "country": "FR",
    "area": "France",
