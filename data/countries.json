@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:53:32.902Z",
+ "generated": "2026-12-30T11:55:10.384Z",
  "artists": {
   "7": {
    "name": "7",
@@ -47569,6 +47569,56 @@
    "score": 100,
    "mbid": "519dd32e-8f30-4380-8826-7aa99169e1bb",
    "mbName": "Дмитрий Дмитриевич Шостакович"
+  },
+  "alain altinoglu": {
+   "name": "Alain Altinoglu",
+   "tracks": 1,
+   "country": "FR",
+   "area": "France",
+   "areaId": "08310658-51eb-3801-80de-5a0739207115",
+   "score": 100,
+   "mbid": "5ef167c1-fa2a-4260-9ed0-2988838b55ad",
+   "mbName": "Alain Altinoglu"
+  },
+  "reek": {
+   "name": "ReeK",
+   "tracks": 1,
+   "country": null,
+   "area": "Queensbridge",
+   "areaId": "675bbb61-a94a-4b54-9242-1fbf81a46ee6",
+   "score": 100,
+   "mbid": "b60f7e15-9b5c-4c7e-9047-3110488c126a",
+   "mbName": "Reek"
+  },
+  "феликс красиловский": {
+   "name": "Феликс Красиловский",
+   "tracks": 1,
+   "country": null,
+   "area": null,
+   "areaId": null,
+   "score": 100,
+   "mbid": "9253f105-4402-4283-93aa-21a7cb54368e",
+   "mbName": "Феликс Красиловский"
+  },
+  "jinjaowo": {
+   "name": "JinjaOwO",
+   "tracks": 1,
+   "country": "DE",
+   "area": "Germany",
+   "areaId": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+   "score": 100,
+   "mbid": "9fefea78-d9ba-4fa9-b628-7937c7c8dbc0",
+   "mbName": "Jinja"
+  },
+  "patterns": {
+   "name": "Patterns",
+   "tracks": 1,
+   "country": "FR",
+   "area": "France",
+   "areaId": "08310658-51eb-3801-80de-5a0739207115",
+   "score": 100,
+   "mbid": "90f16d42-60ba-4b70-b16e-edd83c8827d5",
+   "mbName": "Pretty Patterns"
   }
  },
  "source": "MusicBrainz",
